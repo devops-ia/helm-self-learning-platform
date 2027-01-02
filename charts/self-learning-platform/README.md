@@ -11,7 +11,7 @@ Is an interactive learning platform focused on deliberate practice through hands
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | ialejandro | <hello@ialejandro.rocks> | <https://ialejandro.rocks> |
 
